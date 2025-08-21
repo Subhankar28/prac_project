@@ -1,0 +1,16 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "No dependencies to install for static HTML"
+  build:
+    commands:
+      - echo "No build step required for static HTML"
+  post_build:
+    commands:
+      - echo "Build completed for static HTML site"
+
+artifacts:
+  files:
+    - resturant.html
